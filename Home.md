@@ -15,10 +15,6 @@ Contact information: please submit an issue, and the author will get back to you
 
 This software uses the [Nextflow.io](https://www.nextflow.io/) workflow system to run various analyses appropriate for genomic epidemiology and comparative microbiology purposes. The Nextflow system allows for running the same pipeline on a local computer and on a cluster without changing the code. 
 
-## For University of Oslo Abel users
-
-This software is already available at the UiO Abel cluster. Please see the [[University of Oslo Abel| University-of-Oslo-Abel]] pages for how to run the software on the cluster.
-
 ## Installation
 
 For installation, see the installation pages. Please note: this software has at the time of writing (August 2017) not been tested on any other systems than Ubuntu and on the University of Oslo/Abel cluster (i.e. under slurm).
@@ -46,6 +42,9 @@ The following features are planned for future releases:
   * SNP tree analyses, probably both with parsnp and kSNP
   * Pan-genome analysis, probably using ROARY
 
+## For University of Oslo Abel users
+
+This software is already available at the UiO Abel cluster. Please see the [[University of Oslo Abel| University-of-Oslo-Abel]] pages for how to run the software on the cluster.
 
 ***
 
