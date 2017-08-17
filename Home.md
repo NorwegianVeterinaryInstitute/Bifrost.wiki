@@ -34,7 +34,7 @@ The current pipeline contains the following tracks:
   * Track Two: Assembly
      * Sequences are trimmed with [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic) before assembly with [SPAdes](http://bioinf.spbau.ru/spades). The user can modify most options to both Trimmomatic and SPAdes as they see fit. Once all assemblies are completed, [QUAST](http://quast.sourceforge.net/quast) is run to evaluate results. 
   * Track Three: MLST, virulence and AMR annotation
-     * The software [ARIBA](https://github.com/sanger-pathogens/ariba) is used to annotate MLST, virulence and AMR directly from reads. The user must specify species, and in the case of *E. coli*, the user has to specify the MLST schema.
+     * The software [ARIBA](https://github.com/sanger-pathogens/ariba) is used to annotate MLST, virulence and AMR directly from reads. The user must specify species, which AMR and virulence database to use, and in the case of *E. coli*, which of the two available MLST schemas to use. 
   
 
 ### Planned features:
