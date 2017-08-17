@@ -11,20 +11,22 @@ Author: Karin Lagesen, @karinlag
 Contact information: please submit an issue, and the author will get back to you.
 
 ***
+## Synopsis
+
+This software uses the [Nextflow.io](https://www.nextflow.io/) workflow system to run various analyses appropriate for genomic epidemiology and comparative microbiology purposes. The Nextflow system allows for running the same pipeline on a local computer and on a cluster without changing the code. 
+
 ## For University of Oslo Abel users
 
 This software is already available at the UiO Abel cluster. Please see the [[University of Oslo Abel| University-of-Oslo-Abel]] pages for how to run the software on the cluster.
 
 ## Installation
 
-For installation, see the Installation pages. Please note: this software has at the time of writing (August 2017) not been tested on any other systems than Ubuntu and on the University of Oslo/Abel cluster (i.e. under slurm).
+For installation, see the installation pages. Please note: this software has at the time of writing (August 2017) not been tested on any other systems than Ubuntu and on the University of Oslo/Abel cluster (i.e. under slurm).
 
+## How to run
+For details on how to run, see the Run pages. The pipeline consists of a run script which enables the running of several different tracks. For each track, a nextflow script, a template config file and a template profile file is provided. For each compute system, the profile file needs to be adjusted to ensure that it has the right locations for software, etc. Once this is done, that profile file should not need modification. For each run, the template config script should be modified to specify specific things for that run, such as input data, species, databases needed, options to software, etc.  
 
-## Synopsis
-
-This software uses the [Nextflow.io](https://www.nextflow.io/) workflow system to run various analyses appropriate for genomic epidemiology and comparative microbiology purposes. The Nextflow system allows for running the same pipeline on a local computer and on a cluster without changing the code. 
-
-### Current capabilities
+## Current capabilities
 
 The pipeline has been developed as a series of tracks, where each track has a specific input and a set of logically connected analyses. Each track comes with its own nextflow script and a separate config file, which is used to specify inputs and software options to that specific run.
 
