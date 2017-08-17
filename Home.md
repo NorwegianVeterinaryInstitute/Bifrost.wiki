@@ -17,7 +17,7 @@ This software is already available at the UiO Abel cluster. Please see the [[Uni
 
 ## Installation
 
-For installation, see the Installation pages. Please note: this software has at the time of writing (March 2017) not been tested on any other systems than Ubuntu and on the University of Oslo/Abel cluster (i.e. under slurm)
+For installation, see the Installation pages. Please note: this software has at the time of writing (August 2017) not been tested on any other systems than Ubuntu and on the University of Oslo/Abel cluster (i.e. under slurm).
 
 
 ## Synopsis
@@ -26,15 +26,16 @@ This software uses the [Nextflow.io](https://www.nextflow.io/) workflow system t
 
 ### Current capabilities
 
-The current pipeline contains the following features:
-  * Quality control
+The pipeline has been developed as a series of tracks, where each track has a specific input and a set of logically connected analyses. Each track comes with its own nextflow script and a separate config file, which is used to specify inputs and software options to that specific run.
+
+The current pipeline contains the following tracks:
+  * Track One: Quality control
      * [Fastqc](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is run on all input files, followed by an analysis of the results to help pinpoint bad runs.
-  * Assembly
-     * Sequences are trimmed with [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic) before assembly with [SPAdes](http://bioinf.spbau.ru/spades). The user can modify most options to both Trimmomatic and SPAdes as they see fit. Once all assemblies are completed, a coverage and N50 analysis is done. 
-  * MLST annotation
-     * The software [ARIBA](https://github.com/sanger-pathogens/ariba) is used to annotate MLSTs directly from reads. The user must specify species, and in the case of *E. coli*, the user has to specify the MLST schema.
-  * Antibiotic resistance profiling
-    * The software [ARIBA](https://github.com/sanger-pathogens/ariba) is used to annotate AMR genes directly from reads. 
+  * Track Two: Assembly
+     * Sequences are trimmed with [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic) before assembly with [SPAdes](http://bioinf.spbau.ru/spades). The user can modify most options to both Trimmomatic and SPAdes as they see fit. Once all assemblies are completed, [QUAST](http://quast.sourceforge.net/quast) is run to evaluate results. 
+  * Track three: MLST, virulence and AMR annotation
+     * The software [ARIBA](https://github.com/sanger-pathogens/ariba) is used to annotate MLST, virulence and AMR directly from reads. The user must specify species, and in the case of *E. coli*, the user has to specify the MLST schema.
+  
 
 ### Planned features:
 
