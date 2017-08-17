@@ -15,10 +15,19 @@ Pipeline prerequisites
   * Python3
   * Biopython for python3
 
-Software included in the pipeline:
+Software that the pipeline uses:
   * [Fastqc](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
   * [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
   * [SPAdes](http://bioinf.spbau.ru/spades)
   * [ARIBA](https://github.com/sanger-pathogens/ariba)
+
+Note: ARIBA comes with its own set of dependencies that has to be satisfied.
+
+Note: this software either has to be available in the user's path, or the executable specified in the config files, or be loaded via the 'module' system. More information can be found on the Configuration files page.
+
+## Suggested setup for python software
+
+The author has had good experience with running this using Anaconda 3. Using conda, I've created an environment which includes all of the python packages that I need. I can then do 'pip install ariba' to get that one up and running. This environment should then be activated before running the pipeline.
+
 
 
