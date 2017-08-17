@@ -1,1 +1,4 @@
-[Home](https://github.com/NorwegianVeterinaryInstitute/Bifrost/wiki)
+[Home](wiki)
+[For Abel users] (wiki/University-of-Oslo-Abel)
+[Installation] (wiki/Installation)
+[]
