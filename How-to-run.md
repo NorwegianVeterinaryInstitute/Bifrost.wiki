@@ -4,29 +4,31 @@
 
 These are the different inputs needed to run the Bifrost pipeline:
 
-  * The bifrost scripts
-  * A computer specific executor file (fixed name of nextflow.conf)
-  * An input file describing program options and the input data set (example name here is inputs.conf)
+  * The Bifrost track scripts
+  * A computer specific profile file (should be linked to in nextflow.conf, see conf directory)
+  * An input file describing program options and the input data set (see conf directory for templates)
 
-Sample nextflow.conf and inputs.conf files can be found on the [Configuration files](wiki/Configuration-files) page.
+Sample configuration files can be found on the [Configuration files](wiki/Configuration-files) page and in the conf directory.
 
-Your nextflow.conf file should either be in the same directory as the bifrost.nf script, or in the directory from which you are running the script. Nextflow will merge together what's in your nextflow.conf and your inputs.conf file. These two files have for this pipeline been split in two, so that the user will not have to change a working computer specific file when running on a new data set.
+Your input config file should either be in the same directory as the track nextflow script, or in the directory from which you are running the script. 
 
 ### How to run
 
 Location: you should be in the directory where you want the output produced. 
 
+File name aliases used for example command line:
+* track_file.nf: the bifrost nextflow track file that should be run.
+* input.config: this file is a copy of one of the track template files found in the conf directory. This file has been edited by the user to include the path to the input files, as well as any software option changes. This file needs to be modified for each new data set the pipeline is run on. 
+* profile: this is the computer system specific executor file. The full name of the file is profile.config, but in the command line below, only the part before .config should be given. This file contains information regarding where software is, how much CPU and memory to use, and so on. Users should only need to edit this file once when starting working on a new computer system. 
+* path_to_bifrost_software: location of where the Bifrost software lives (i.e. the last directory name should be Bifrost).
+* output_directory_name: name of the output directory that will be created.
+
+
 ```
-nextflow -c <path to computer config file>/inputs.conf run <path to bifrost scripts>/bifrost.nf  
+path_to_bifrost_software/run_track.sh track_file.nf input.config profile output_directory_name
+
 ```
 
 ## Output
 
-You will end up with the following output directories:
-
-  * Fastqc_raw
-  * Trimmed
-  * Fastqc_trimmed
-  * Spades
-  * MLST
-  * AMR
+The output will be found in the output directory as specified in the command line. To find out more about what output is produced per track, see the [Current tracks](Current-tracks) page.
