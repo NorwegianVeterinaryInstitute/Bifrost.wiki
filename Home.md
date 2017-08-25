@@ -20,11 +20,11 @@ This software uses the [Nextflow.io](https://www.nextflow.io/) workflow system t
 For installation, see the installation pages. Please note: this software has at the time of writing (August 2017) not been tested on any other systems than Ubuntu and on the University of Oslo/Abel cluster (i.e. under slurm).
 
 ## How to run
-For details on how to run, see the Run pages. The pipeline consists of a run script which enables the running of several different tracks. For each track, a nextflow script, a template config file and a template profile file is provided. For each compute system, the profile file needs to be adjusted to ensure that it has the right locations for software, etc. Once this is done, that profile file should not need modification. For each run, the template config script should be modified to specify specific things for that run, such as input data, species, databases needed, options to software, etc.  
+For details on how to run, see the Run pages. The pipeline consists of a run script which enables the running of several different tracks. Each track consists of several different tools which result in an analysis. For each track, a nextflow script, a template config file and a template profile file is provided. For each compute system, the profile file needs to be adjusted to ensure that it has the right locations for software, etc. Once this is done, that profile file should not need modification. For each run, the template config script should be modified to specify specific things for that run, such as input data, species, databases needed, options to software, etc.  
 
 ## Current capabilities
 
-The pipeline has been developed as a series of tracks, where each track has a specific input and a set of logically connected analyses. Each track comes with its own nextflow script and a separate config file, which is used to specify inputs and software options to that specific run.
+The pipeline has been developed as a series of tracks, where each track has a specific input and a set of logically connected analyses. Each track comes with its own nextflow script and a separate config file, which is used to specify inputs and software options for that specific run.
 
 The current pipeline contains the following tracks:
   * Track One: Quality control
