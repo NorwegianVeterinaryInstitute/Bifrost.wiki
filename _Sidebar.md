@@ -4,3 +4,4 @@
 #### [Configuration files](wiki/Configuration-files)
 #### [Current tracks]()
 #### [For Abel users](wiki/University-of-Oslo-Abel)
+#### [Abel](wiki/University-of-Oslo-Abel)
