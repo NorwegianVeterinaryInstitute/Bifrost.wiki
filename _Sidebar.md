@@ -2,5 +2,5 @@
 #### [Installation](Installation)
 #### [How to run](How-to-run)
 #### [Configuration files](Configuration-files)
-#### [Current tracks]()
+#### [Current tracks](Current-tracks)
 #### [University of Oslo users](University-of-Oslo-Abel)
