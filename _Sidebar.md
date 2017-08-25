@@ -1,6 +1,7 @@
 #### [Home](wiki)
 #### [Installation](wiki/Installation)
 #### [How to run](wiki/How-to-run)
+#### [Test](wiki/How-to-run)
 #### [Configuration files](wiki/Configuration-files)
 #### [Current tracks]()
 #### [For Abel users](wiki/University-of-Oslo-Abel)
