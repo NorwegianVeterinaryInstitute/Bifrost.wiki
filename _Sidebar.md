@@ -3,4 +3,4 @@
 #### [How to run](wiki/How-to-run)
 #### [Configuration files](wiki/Configuration-files)
 #### [Current tracks]()
-#### [For University of Oslo users](wiki/University-of-Oslo-Abel)
+#### [University of Oslo users](wiki/University-of-Oslo-Abel)
