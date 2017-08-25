@@ -23,7 +23,7 @@ Software that the pipeline uses:
 
 Note: ARIBA comes with its own set of dependencies that has to be satisfied.
 
-Note: this software either has to be available in the user's path, or the executable specified in the config files, or be loaded via the 'module' system. More information can be found on the Configuration files page.
+Note: this software either has to be available in the user's path, or the executable specified in the config files, or be loaded via the 'module' system. More information can be found on the [Configuration files](Configuration-files) page.
 
 ## Suggested setup for python software
 
