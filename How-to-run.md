@@ -23,10 +23,9 @@ File name aliases used for example command line:
 * path_to_bifrost_software: location of where the Bifrost software lives (i.e. the last directory name should be Bifrost).
 * output_directory_name: name of the output directory that will be created.
 
-
+### Command line example
 ```
 path_to_bifrost_software/run_track.sh track_file.nf input.config profile output_directory_name
-
 ```
 
 ## Output
