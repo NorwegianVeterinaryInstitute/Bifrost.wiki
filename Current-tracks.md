@@ -1,5 +1,3 @@
-## Current tracks
-
 The pipeline has been developed as a series of tracks, where each track has a specific input and a set of logically connected analyses. Each track comes with its own nextflow script and a separate config file, which is used to specify inputs and software options for that specific run.
 
 The current pipeline contains the following tracks:
