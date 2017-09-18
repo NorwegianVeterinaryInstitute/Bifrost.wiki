@@ -1,5 +1,3 @@
-# Usage on the University of Oslo Abel cluster
-
 Bifrost can be used on the University of Oslo cluster.
 
 ## Users with access to the NN9305k project.
