@@ -1,5 +1,3 @@
-# How to run Bifrost
-
 ## Input
 
 These are the different inputs needed to run the Bifrost pipeline:
