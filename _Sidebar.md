@@ -1,4 +1,4 @@
-#### [Home](wiki)
+#### [Home](Home)
 #### [Installation](Installation)
 #### [How to run](How-to-run)
 #### [Configuration files](Configuration-files)
