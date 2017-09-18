@@ -23,11 +23,11 @@ Software that the pipeline uses:
 
 Note: ARIBA comes with its own set of dependencies that has to be satisfied.
 
-Note: this software either has to be available in the user's path, or the executable specified in the config files, or be loaded via the 'module' system. More information can be found on the [Configuration files](Configuration-files) page.
+Note: the software mentioned above either has to be available in the user's path, or the executables specified in the config files, or be loaded via the 'module' system. More information can be found on the [Configuration files](Configuration-files) page.
 
-## Suggested setup for python software
+## Suggested setup for python software, including ARIBA
 
-The author has had good experience with running this using Anaconda 3. Using conda, I've created an environment which includes all of the python packages that I need. I can then do 'pip install ariba' to get that one up and running. This environment should then be activated before running the pipeline.
+The author has had good experience with running this using Anaconda 3. Using conda, I've created an environment which includes all of the python packages that is needed. I can then do 'pip install ariba' to get that one up and running. This environment should then be activated before running the pipeline.
 
 
 
