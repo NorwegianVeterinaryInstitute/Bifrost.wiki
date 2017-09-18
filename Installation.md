@@ -1,5 +1,3 @@
-# How to install Bifrost
-
 ## Disclaimer
 
 This software is not by any means production ready. It has been tested on the University of Oslo Abel cluster and on Ubuntu. It may break in spectacular ways without any warning. The author appreciates reports of successes and failures, but may not have the capacity to assist with figuring out failures.
