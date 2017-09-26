@@ -19,4 +19,5 @@ Nextflow.io is a java program, which needs access to java. To get access to the 
 ```
 $ module load java/jdk1.7.0_80
 ```
+For other modules and software, please see the [NVI's abel wiki](https://github.com/NorwegianVeterinaryInstitute/Info/wiki) for more information.
 
