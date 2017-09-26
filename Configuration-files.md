@@ -15,20 +15,7 @@ A sample executor file is included with the code, and more samples can be found 
 
 This file contains information regarding data that is to be processed, as well as options to programs. 
 
------
-## Sample executor files
 
-### Sample University of Oslo Abel slurm executor
-
-```
-process {
-  executor='slurm'
-  time = '10m'
-  clusterOptions = '--job-name=nxf_test --account=nn9305k --mem-per-cpu=3140'
-} 
-```
-
-Explanation:
 
 
 
