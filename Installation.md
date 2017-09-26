@@ -17,6 +17,7 @@ Software that the pipeline uses:
   * [Fastqc](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
   * [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
   * [SPAdes](http://bioinf.spbau.ru/spades)
+  * [QUAST](http://quast.sourceforge.net/)
   * [ARIBA](https://github.com/sanger-pathogens/ariba)
 
 Note: ARIBA comes with its own set of dependencies that has to be satisfied.
