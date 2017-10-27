@@ -21,6 +21,11 @@ cd name_of_directory
 #then, per fastq file that you want to run on, do
 ln -s path/to/file/fastq_filename .
 ```
+Please note the dot (period) at the end of the last command.
+
+### How to ensure that the path to your input files are correct
+
+Run `ls template_input_pattern`. If the pattern is correct, you should see a list of your files.
 
 ### How to run
 
