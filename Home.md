@@ -29,10 +29,11 @@ The pipeline has been developed as a series of tracks, where each track has a sp
 The current pipeline contains the following tracks:
   * Track One: Quality control
      * [Fastqc](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is run on all input files, followed by an analysis of the results to help pinpoint bad runs.
-  * Track Two: Assembly
-     * Sequences are trimmed with [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic) before assembly with [SPAdes](http://bioinf.spbau.ru/spades). The user can modify most options to both Trimmomatic and SPAdes as they see fit. Once all assemblies are completed, [QUAST](http://quast.sourceforge.net/quast) is run to evaluate results. 
-  * Track Three: MLST, virulence and AMR annotation
+  * Track Two: MLST, virulence and AMR annotation
      * The software [ARIBA](https://github.com/sanger-pathogens/ariba) is used to annotate MLST, virulence and AMR directly from reads. The user must specify species, which AMR and virulence database to use, and in the case of *E. coli*, which of the two available MLST schemas to use. 
+  * Track Three: Assembly
+     * Sequences are trimmed with [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic) before assembly with [SPAdes](http://bioinf.spbau.ru/spades). The user can modify most options to both Trimmomatic and SPAdes as they see fit. Once all assemblies are completed, [QUAST](http://quast.sourceforge.net/quast) is run to evaluate results. 
+
   
 
 ### Planned features:
