@@ -6,9 +6,21 @@ These are the different inputs needed to run the Bifrost pipeline:
   * A computer specific profile file (should be linked to in nextflow.conf, see conf directory)
   * An input file describing program options and the input data set (see conf directory for templates)
 
-Sample configuration files can be found on the [Configuration files](wiki/Configuration-files) page and in the conf directory.
+Sample configuration files can be found in the conf directory.
 
 Your input config file should either be in the same directory as the track nextflow script, or in the directory from which you are running the script. 
+
+### Running on a subset of your data
+
+In case you want to run on just a couple of your samples, the easiest way is to create a new directory somewhere, and then create symbolic links to the files you want to run.
+
+```
+mkdir name_of_directory
+cd name_of_directory
+
+#then, per fastq file that you want to run on, do
+ln -s path/to/file/fastq_filename .
+```
 
 ### How to run
 
