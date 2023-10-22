@@ -15,13 +15,7 @@ The current pipeline contains the following scripts:
   * asm_annot.nf: Assembly and annotation
       *  This script first runs through `fastqc` and `multiqc`, before stripping
       PhiX using `bbduk`, trimming with `trimmomatic`, assembly with `SPAdes`,
-      assembly polishing with `pilon`, evaluating assemblies with `QUAST`,
-      before annoating with `prokka`. Common options to each of these programs
+      assembly polishing with `pilon`, before evaluating assemblies with `QUAST`. 
+      Common options to each of these programs
       can be specified in the config file for that script.
 
-### Planned features:
-
-The following features are planned for future releases:
-  * Species identification
-  * SNP tree analyses, probably both with parsnp and kSNP
-  * Pan-genome analysis, probably using ROARY
