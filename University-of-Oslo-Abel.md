@@ -16,11 +16,11 @@ environment for the other tools, as described on the Installation webpages.
 
 ## Options and modules
 
-Note: accurate as of October 2018.
+Note: accurate as of October 2023.
 
 Nextflow.io is a java program, which needs access to java. To get access to the
 right java:
 
 ```
-$ module load java
+$ module load Java/11.0.16
 ```
